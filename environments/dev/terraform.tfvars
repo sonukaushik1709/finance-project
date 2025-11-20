@@ -5,6 +5,12 @@ rgs = {
     location = "centralindia"
 
   }
+   rg2 = {
+
+    name     = "flipcart1"
+    location = "centralindia"
+
+  }
 }
 
 vnets = {
